@@ -1,0 +1,9 @@
+       IDENTIFICATION DIVISION.
+       PROGRAM-ID. multi-dash-name.
+       DATA DIVISION.
+       WORKING-STORAGE SECTION.
+       01 EMPLOYEE-NAME PIC X(30).
+       PROCEDURE DIVISION.
+           MOVE "John Smith" TO EMPLOYEE-NAME
+           DISPLAY EMPLOYEE-NAME
+           GOBACK.
