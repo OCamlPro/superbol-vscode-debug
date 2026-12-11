@@ -21,6 +21,7 @@
 * Enable launching a debug session outside a workspace [PR #16](https://github.com/ocamlpro/superbol-vscode-debug/pull/16)
 * Set `gdbtty` to `false` by default [PR #15](https://github.com/ocamlpro/superbol-vscode-debug/pull/15)
 * Fix handling of programs with dashes `-` in their name [PR #14](https://github.com/ocamlpro/superbol-vscode-debug/pull/14)
+* Fix handling of programs with several dashes `-` in their name [Issue superbol-studio-oss#757](https://github.com/OCamlPro/superbol-studio-oss/issues/757)
 
 ## 3.32.0
 * Updates [Issue #138](https://github.com/OlegKunitsyn/gnucobol-debug/issues/138) by MARCOS MARTINS DUMA

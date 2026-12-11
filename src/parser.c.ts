@@ -33,7 +33,7 @@ function cobEncodeInvalidChars (s: string): string {
     // TODO: properly mimick `libcob:cob_encode_invalid_chars`
     // Meaning: Also replace any character in /[^a-zA-Z0-9-]/ into "_XX", where
     // XX is the hexadecimal ascii code of the characher being replaced
-    return s.replace("-","__");
+    return s.replace(/-/g, "__");
 }
 
 // Minimalistic one-entry cache.
