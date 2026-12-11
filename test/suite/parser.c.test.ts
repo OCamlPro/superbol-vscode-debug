@@ -69,6 +69,13 @@ suite("C code parse", () => {
 		assert.equal('WS-BILL', parsed.getVariableByC('petstore_.b_14').cobolName);
 		assert.equal('TOTAL-QUANTITY', parsed.getVariableByC('petstore_.f_15').cobolName);
 	});
+	test("Program name with several dashes", () => {
+		const parsed = new SourceMap(cwd, ['multi-dash-name.cbl']);
+
+		assert.equal('b_17', parsed.getVariableByCobol('multi__dash__name_.EMPLOYEE-NAME').cName);
+		assert.equal('b_17', parsed.findVariableByCobol('multi__dash__name_', 'EMPLOYEE-NAME').cName);
+		assert.equal('EMPLOYEE-NAME', parsed.getVariableByC('multi__dash__name_.f_17').cobolName);
+	});
 	test("Find variables by function and COBOL name", () => {
 		const parsed = new SourceMap(cwd, ['petstore.cbl']);
 
